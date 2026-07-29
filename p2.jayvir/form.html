@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="Form-container">
+        <h2>Start-Driven Interface Design</h2>
+        <form onsubmit="event.preventDefault();">
+
+         <div class="form-field">
+            <label for="active-input">Interective entry:</label>
+            <input type="text" id="active-input" placeholder="A customer styled text"><br><br>
+        </div>
+        <div class="form-field">
+            <label for="Locked-input">Disable entry:</label>
+            <input type="text" id="Locked-input" value="This is a disabled input" disabled><br><br>
+        </div>
+            
+
+        <button type="submit" class="btn-action">Commite for date</button>
+        </form>
+    </div>
+</body>
+</html>
